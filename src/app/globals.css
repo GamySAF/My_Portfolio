@@ -5,3 +5,9 @@
 @theme {
   --color-brand: #00ff88;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Offset for fixed navbars */
