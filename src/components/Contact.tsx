@@ -29,7 +29,7 @@ const ContactSection = () => {
       icon: <Github className="w-8 h-8 text-slate-800 dark:text-slate-300" />,
       color: "from-slate-400/20 to-slate-600/20 dark:from-slate-600/20 dark:to-slate-900/20",
       accent: "bg-slate-950 dark:bg-white",
-      href: "https://github.com/GamySAF"
+      href: "https://github.com/Gamy_SAF"
     },
     {
       name: "Telegram",
