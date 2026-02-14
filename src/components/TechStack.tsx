@@ -9,7 +9,7 @@ const technologies = [
   { name: "TypeScript", color: "text-blue-600", shadow: "shadow-blue-700/20" },
   { name: "Tailwind", color: "text-cyan-400", shadow: "shadow-cyan-400/20" },
   { name: "Node.js", color: "text-green-500", shadow: "shadow-green-500/20" },
-  { name: "Framer", color: "text-purple-500", shadow: "shadow-purple-500/20" },
+  { name: "Express js", color: "text-purple-500", shadow: "shadow-purple-500/20" },
   { name: "PostgreSQL", color: "text-indigo-400", shadow: "shadow-indigo-400/20" },
   { name: "MongoDB", color: "text-emerald-500", shadow: "shadow-emerald-500/20" },
   { name: "Git", color: "text-orange-600", shadow: "shadow-orange-600/20" },
@@ -33,7 +33,7 @@ export default function TechStack() {
             Stack & Tools
           </span>
           <h2 className="text-3xl md:text-5xl font-black tracking-tighter text-zinc-900 dark:text-zinc-100">
-            Powered by the <span className="text-blue-600">Best.</span>
+           Tools and Technologies That Power <span className="text-blue-600"> My Web Creations.</span>
           </h2>
         </div>
       </motion.div>

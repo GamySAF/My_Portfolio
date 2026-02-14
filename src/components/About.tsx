@@ -46,27 +46,20 @@ export default function About() {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 text-[10px] font-black uppercase tracking-[0.2em] border border-blue-500/20">
               <Sparkles size={12} strokeWidth={3} />
-              The Profile
+              About Me
             </div>
             
-            <h2 className="text-4xl md:text-5xl font-black text-zinc-900 dark:text-zinc-100 tracking-tighter leading-[0.85]">
-              Gemechis <br />
-              <span className="relative inline-block mt-2">
-                <span className="relative z-10 text-blue-600 font-serif italic font-light">Full-Stack</span>
-                <motion.div 
-                  initial={{ width: 0 }}
-                  whileInView={{ width: "100%" }}
-                  className="absolute bottom-2 left-0 h-3 bg-blue-500/10 -z-10"
-                />
-              </span>
+            <h2 className=" relative z-10 text-blue-600 font-serif italic font-light  text-4xl md:text-5xl  tracking-tighter leading-[0.85]">
+              Modern Web Developer <br />
+             
             </h2>
             
             <p className="text-base text-zinc-600 dark:text-zinc-400 leading-relaxed font-medium">
-              I specialize in building **high-integrity** software. From scalable cloud architecture to fluid frontend motion, I ensure every line of code serves a purpose.
+              I’m passionate about building web applications and learning new technologies. I focus on writing clean, maintainable code and creating interfaces that are easy to use and enjoyable for users.
             </p>
 
             <div className="flex flex-wrap gap-2">
-              {['Next.js', 'Postgres', 'TypeScript', 'AWS'].map((tag) => (
+              {['Next.js', 'TypeScript', 'Tailwind','NodeJS'].map((tag) => (
                 <div key={tag} className="px-3 py-1 text-[10px] font-bold rounded-md bg-white dark:bg-zinc-900 text-zinc-400 border border-zinc-200 dark:border-zinc-800 shadow-sm">
                   {tag}
                 </div>
@@ -102,8 +95,8 @@ export default function About() {
 
             {/* Metric Cards */}
            {[
-  { label: "Exp.", value: "2+", icon: <Cpu size={18} />, color: "from-blue-500/20" },
-  { label: "Done", value: "15+", icon: <Code2 size={18} />, color: "from-emerald-500/20" },
+  { label: "Exp.", value: "1+", icon: <Cpu size={18} />, color: "from-blue-500/20" },
+  { label: "Done", value: "Several Projects", icon: <Code2 size={18} />, color: "from-emerald-500/20" },
   { label: "Speed", value: "100", icon: <Zap size={18} />, color: "from-amber-500/20" },
   { label: "Global", value: "Remote", icon: <Globe2 size={18} />, color: "from-purple-500/20" }
 ].map((stat, i) => (
