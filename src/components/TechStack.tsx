@@ -81,13 +81,7 @@ export default function TechStack() {
         </motion.div>
       </div>
 
-      <motion.p 
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        className="text-center mt-8 text-zinc-400 dark:text-zinc-600 text-[10px] md:text-xs font-medium italic"
-      >
-        (Hover to inspect)
-      </motion.p>
+    
     </section>
   );
 }

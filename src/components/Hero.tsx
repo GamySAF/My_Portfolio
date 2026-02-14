@@ -51,7 +51,7 @@ export default function Hero() {
             transition={{ delay: 0.1 }}
             className="text-5xl md:text-8xl font-black tracking-tight text-zinc-900 dark:text-zinc-100 leading-[1.1]"
           >
-            Modern <span className="text-blue-600">Web</span> <br /> 
+            Turning Ideas  <span className="text-blue-600">into</span> <br /> 
             <div className="h-[1.1em] relative flex justify-center overflow-hidden">
                <AnimatePresence mode="wait">
                   <motion.span
@@ -61,7 +61,7 @@ export default function Hero() {
                     exit={{ y: -40, opacity: 0 }}
                     className="absolute"
                   >
-                    Experiences<span className="text-blue-600">.</span>
+                    Web Products.<span className="text-blue-600">.</span>
                   </motion.span>
                </AnimatePresence>
             </div>
@@ -75,8 +75,8 @@ export default function Hero() {
           transition={{ delay: 0.2 }}
           className="max-w-2xl mx-auto text-lg md:text-xl text-zinc-600 dark:text-zinc-400 leading-relaxed font-medium"
         >
-          I'm <span className="text-zinc-900 dark:text-zinc-100 font-bold">Gemechis</span>. 
-          I build fast, accessible interfaces using React, Next.js, and Node.js.
+          I'm <span className="text-zinc-900 dark:text-zinc-100 font-bold">Gemechis Sinishaw</span>. 
+         I build fast, accessible, and scalable web applications using React, Next.js, Node.js, TypeScript, and Tailwind CSS, focusing on clean code, performance, and seamless user experiences.
         </motion.p>
 
         {/* Actions */}
@@ -87,7 +87,7 @@ export default function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <button className="group relative px-8 py-4 bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 font-bold rounded-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-xl shadow-zinc-900/10 dark:shadow-none">
-            <span>Start a Project</span>
+            <span>Start Exploring</span>
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
           </button>
           
