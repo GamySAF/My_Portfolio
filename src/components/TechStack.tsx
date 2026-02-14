@@ -19,7 +19,8 @@ export default function TechStack() {
   const duplicatedTech = [...technologies, ...technologies, ...technologies];
 
   return (
-    <section className="py-16 md:py-24 bg-zinc-50 dark:bg-zinc-950 overflow-hidden perspective-1000">
+    /* Changed py-16 md:py-24 to pt-16 md:pt-24 pb-0 to remove bottom space */
+    <section className="pt-16 md:pt-24 pb-0 bg-zinc-50 dark:bg-zinc-950 overflow-hidden perspective-1000">
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -80,8 +81,6 @@ export default function TechStack() {
           ))}
         </motion.div>
       </div>
-
-    
     </section>
   );
 }

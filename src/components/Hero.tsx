@@ -28,7 +28,7 @@ export default function Hero() {
       </div>
 
       {/* 2. Main Content */}
-      <div className="max-w-4xl w-full text-center space-y-10">
+      <div className="max-w-4xl w-full text-center space-y-8"> {/* Reduced space-y-10 to 8 */}
         
         {/* Availability Badge */}
         <motion.div 
@@ -49,8 +49,8 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-8xl font-black tracking-tight text-zinc-900 dark:text-zinc-100 leading-[1.1]"
-          >
+            className="text-4xl md:text-7xl font-black tracking-tight text-zinc-900 dark:text-zinc-100 leading-[1.1]" 
+          > {/* Reduced text sizes from 5xl/8xl to 4xl/7xl */}
             Turning Ideas  <span className="text-blue-600">into</span> <br /> 
             <div className="h-[1.1em] relative flex justify-center overflow-hidden">
                <AnimatePresence mode="wait">
@@ -73,30 +73,29 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="max-w-2xl mx-auto text-lg md:text-xl text-zinc-600 dark:text-zinc-400 leading-relaxed font-medium"
-        >
+          className="max-w-xl mx-auto text-base md:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed font-medium"
+        > {/* Reduced text size and max-width for a tighter look */}
           I'm <span className="text-zinc-900 dark:text-zinc-100 font-bold">Gemechis Sinishaw</span>. 
-         I build fast, accessible, and scalable web applications using React, Next.js, Node.js, TypeScript, and Tailwind CSS, focusing on clean code, performance, and seamless user experiences.
+         I build fast, accessible, and scalable web applications focusing on clean code and seamless user experiences.
         </motion.p>
 
-        {/* Actions */}
-        <motion.div 
+        {/* Actions - Now Horizontal and Compact */}
+     <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
-        >
-          <button className="group relative px-8 py-4 bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 font-bold rounded-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-xl shadow-zinc-900/10 dark:shadow-none">
+          className="flex flex-row items-center justify-center gap-3 md:gap-4" 
+        > 
+          <button className="group relative px-5 py-2.5 md:px-8 md:py-4 bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 text-sm md:text-base font-bold rounded-xl md:rounded-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-zinc-900/10 dark:shadow-none">
+            {/* Kept small sizes, added md:px-8, md:py-4, and md:text-base */}
             <span>Start Exploring</span>
-            <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+            <ArrowRight size={16} className="md:w-5 md:h-5 group-hover:translate-x-1 transition-transform" />
           </button>
           
           <div className="flex items-center gap-2">
-            <button className="p-4 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800 rounded-2xl hover:text-blue-600 transition-all shadow-sm">
-              <Github size={20} />
-            </button>
-            <button className="p-4 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800 rounded-2xl hover:text-blue-600 transition-all shadow-sm">
-              <Linkedin size={20} />
+            <button className="p-2.5 md:p-4 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800 rounded-xl md:rounded-2xl hover:text-blue-600 transition-all shadow-sm">
+              {/* Kept small padding, added md:p-4 and md:rounded-2xl */}
+              <Github className="w-[18px] h-[18px] md:w-[22px] md:h-[22px]" />
             </button>
           </div>
         </motion.div>
