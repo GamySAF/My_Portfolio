@@ -6,7 +6,7 @@ import { Github, ExternalLink, ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
-    title: "Nexus AI",
+    title: "my project AI",
     category: "SaaS Platform",
     description: "Enterprise-grade AI workflow automation with real-time analytics dashboard.",
     tech: ["Next.js 15", "OpenAI", "Prisma"],
