@@ -33,7 +33,7 @@ export default function About() {
   };
 
   return (
-    <section className="relative py-24 bg-zinc-50 dark:bg-zinc-950 overflow-hidden perspective-1000">
+    <section className="relative py-10 bg-zinc-50 dark:bg-zinc-950 overflow-hidden perspective-1000">
       <div className="max-w-5xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
