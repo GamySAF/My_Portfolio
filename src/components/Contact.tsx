@@ -99,7 +99,7 @@ const ContactSection = () => {
               <div className="absolute bottom-6 w-24 h-4 bg-gradient-to-r from-transparent via-zinc-400/30 dark:via-white/20 to-transparent skew-x-12" />
             </div>
 
-            {/* Label & Handle */}
+        
             <div className="mt-4 text-center">
               {/* Increased text weight for Light Mode legibility */}
               <h3 className="text-xl font-black text-zinc-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors uppercase tracking-[0.2em] text-sm">
