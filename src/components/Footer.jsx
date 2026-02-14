@@ -68,7 +68,7 @@ const RefinedUltraFooter = () => {
           </div>
         </div>
 
-        {/* Bottom Metadata - Legible contrast */}
+        {/* Bottom Metadata is added- Legible contrast */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 px-10 md:flex-row opacity-60">
           <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-slate-500 dark:text-slate-400">
             Handcrafted by <span className="text-black dark:text-white">Your Name</span> © 2026
