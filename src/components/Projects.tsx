@@ -14,7 +14,7 @@ const projects = [
     link: "https://price-watch-teal.vercel.app/",
     github: "https://github.com/GamySAF/PriceWatch",
     size: "sm",
-    image: "/price_watch.png", // 👈 add this
+    image: "Price_watch.png", // 👈 add this
   },
   {
     title: "EthioChinet",
