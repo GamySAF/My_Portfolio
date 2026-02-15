@@ -8,24 +8,24 @@ const ContactSection = () => {
   const platforms = [
     {
       name: "Email Me",
-      handle: "yourname@email.com",
+      handle: "gammiigamy@gmail.com",
       icon: <Mail className="w-8 h-8 text-pink-600 dark:text-pink-400" />,
       // Light mode colors made slightly more saturated to stand out on white
       color: "from-pink-500/20 to-purple-500/20 dark:from-pink-600/20 dark:to-purple-600/20",
       accent: "bg-pink-500",
-      href: "mailto:yourname@email.com"
+      href: "mailto:gammiigamy@gmail.com"
     },
     {
       name: "Call Me",
-      handle: "+123 456 7890",
+      handle: "+251 945721686",
       icon: <Phone className="w-8 h-8 text-blue-600 dark:text-blue-400" />,
       color: "from-blue-500/20 to-indigo-500/20 dark:from-blue-600/20 dark:to-indigo-600/20",
       accent: "bg-blue-500",
-      href: "tel:+1234567890"
+      href: "tel:+251945721686"
     },
     {
       name: "GitHub",
-      handle: "github.com/yourusername",
+      handle: "github.com/Gamy_SAF",
       icon: <Github className="w-8 h-8 text-slate-800 dark:text-slate-300" />,
       color: "from-slate-400/20 to-slate-600/20 dark:from-slate-600/20 dark:to-slate-900/20",
       accent: "bg-slate-950 dark:bg-white",
@@ -33,11 +33,11 @@ const ContactSection = () => {
     },
     {
       name: "Telegram",
-      handle: "@yourtelegram",
+      handle: "@Gamy_SAF",
       icon: <Send className="w-8 h-8 text-cyan-600 dark:text-cyan-400" />,
       color: "from-cyan-500/20 to-blue-500/20 dark:from-cyan-600/20 dark:to-blue-600/20",
       accent: "bg-cyan-500",
-      href: "https://t.me/yourtelegram"
+      href: "https://t.me/Gamy_SAF"
     }
   ];
 
