@@ -53,7 +53,7 @@ export default function UltraNavbar() {
         <div className="max-w-6xl mx-auto px-6 flex justify-between items-center text-zinc-900 dark:text-zinc-100">
           {/* Logo */}
           <Link href="/" className="font-black text-2xl tracking-tighter hover:opacity-80 transition-opacity">
-            Full Stack Developer<span className="text-blue-600">.</span>
+            Full Stack<span className="text-blue-600"> Developer.</span>
           </Link>
 
           {/* Desktop Tools */}
