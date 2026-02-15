@@ -14,7 +14,8 @@ const projects = [
     link: "https://price-watch-teal.vercel.app/",
     github: "https://github.com/GamySAF/PriceWatch",
     size: "sm",
-    image: "Price_watch.png", // 👈 add this
+    darkImage: "Price_watch.png", // 👈 add this
+    image:"Price_watch_whitemode.png"
   },
   {
     title: "EthioChinet",
@@ -25,7 +26,8 @@ const projects = [
     github: "#",
     size: "sm",
     color: "from-emerald-600/20",
-     image: "/ethiochinet.png",
+    darkImage : "/ethiochinet.png",
+       image:"ethiochinet_whitemode.png"
   },
  
 ];
@@ -58,18 +60,27 @@ export default function Projects() {
   } group relative rounded-[2.5rem] bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 overflow-hidden h-[500px] flex flex-col`}
 >
  {/* Dedicated Image Area */}
-<div className="relative h-[280px] md:h-[320px] w-full overflow-hidden border-b border-zinc-200 dark:border-zinc-800 bg-[#0a0a0b] flex items-center justify-center p-4">
-  {/* The Image */}
+{/* Dedicated Image Area */}
+<div className="relative h-[280px] md:h-[320px] w-full overflow-hidden border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#0a0a0b] flex items-center justify-center p-4 transition-colors duration-500">
+  
+  {/* Light Mode Image */}
   <img
     src={project.image}
-    alt={project.title}
-    className="w-full h-full object-contain scale-125 md:scale-110 transition-transform duration-700 group-hover:scale-125 drop-shadow-[0_0_30px_rgba(37,99,235,0.3)]"
+    alt={`${project.title} Light Mode`}
+    className="w-full h-full object-contain scale-125 md:scale-110 transition-all duration-700 group-hover:scale-125 block dark:hidden"
+  />
+
+  {/* Dark Mode Image */}
+  <img
+    src={project.darkImage || project.image} // Fallback to light if no dark version provided
+    alt={`${project.title} Dark Mode`}
+    className="w-full h-full object-contain scale-125 md:scale-110 transition-all duration-700 group-hover:scale-125 hidden dark:block drop-shadow-[0_0_30px_rgba(37,99,235,0.3)]"
   />
   
-  {/* Tech Badges - Repositioned to not overlap the center UI */}
+  {/* Tech Badges */}
   <div className="absolute top-4 right-4 flex flex-wrap justify-end gap-2">
     {project.tech.map((t) => (
-      <span key={t} className="px-2 py-1 bg-zinc-900/80 backdrop-blur-md rounded border border-zinc-700 text-[9px] font-bold uppercase text-zinc-300">
+      <span key={t} className="px-2 py-1 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md rounded border border-zinc-200 dark:border-zinc-700 text-[9px] font-bold uppercase text-zinc-600 dark:text-zinc-300">
         {t}
       </span>
     ))}
