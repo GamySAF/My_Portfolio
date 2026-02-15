@@ -74,23 +74,34 @@ export default function Hero() {
          I build fast, accessible, and scalable web applications focusing on clean code and seamless user experiences.
         </motion.p>
 
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.3 }}
-          className="flex flex-row items-center justify-center gap-3 md:gap-4" 
-        > 
-          <button className="group relative px-4 py-2 md:px-8 md:py-4 bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 text-sm md:text-base font-bold rounded-xl md:rounded-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-zinc-900/10 dark:shadow-none">
-            <span>Start Exploring</span>
-            <ArrowRight size={16} className="md:w-5 md:h-5 group-hover:translate-x-1 transition-transform" />
-          </button>
-          
-          <div className="flex items-center gap-2">
-            <button className="p-2 md:p-4 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800 rounded-xl md:rounded-2xl hover:text-blue-600 transition-all shadow-sm">
-              <Github className="w-[18px] h-[18px] md:w-[22px] md:h-[22px]" />
-            </button>
-          </div>
-        </motion.div>
+      <motion.div 
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 0.3 }}
+  className="flex flex-row items-center justify-center gap-3 md:gap-4" 
+> 
+  {/* Call to Action Link */}
+  <a 
+    href="#projects" 
+    className="group relative px-4 py-2 md:px-8 md:py-4 bg-zinc-900 dark:bg-zinc-100 text-zinc-100 dark:text-zinc-900 text-sm md:text-base font-bold rounded-xl md:rounded-2xl hover:scale-105 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-zinc-900/10 dark:shadow-none"
+  >
+    <span>Start Exploring</span>
+    <ArrowRight size={16} className="md:w-5 md:h-5 group-hover:translate-x-1 transition-transform" />
+  </a>
+  
+  <div className="flex items-center gap-2">
+    {/* GitHub Link */}
+    <a 
+      href="https://github.com/GamySAF/" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="p-2 md:p-4 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-800 rounded-xl md:rounded-2xl hover:text-blue-600 hover:border-blue-600/30 transition-all shadow-sm flex items-center justify-center"
+      aria-label="View GitHub Profile"
+    >
+      <Github className="w-[18px] h-[18px] md:w-[22px] md:h-[22px]" />
+    </a>
+  </div>
+</motion.div>
       </div>
     </section>
   );
