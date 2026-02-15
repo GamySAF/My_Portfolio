@@ -7,7 +7,7 @@ const RefinedUltraFooter = () => {
   const socialLinks = [
     { 
       Icon: Github, 
-      href: "https://github.com/Gamy_SAF", 
+      href: "https://github.com/GamySAF/", 
       label: "GitHub" 
     },
     { 
