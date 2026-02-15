@@ -19,13 +19,13 @@ export default function Hero() {
   if (!mounted) return <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950" />;
 
   return (
-    /* Changed min-h-screen to min-h-[70vh] on small screens to reduce overall height */
+   
   <section className="relative min-h-0 md:min-h-screen flex flex-col items-center justify-start md:justify-center px-6 pt-32 pb-4 md:pt-0 md:pb-0 overflow-hidden bg-zinc-50 dark:bg-zinc-950 transition-colors duration-300">   <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-full -z-10">
         <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-blue-500/10 dark:bg-blue-600/5 blur-[120px]" />
         <div className="absolute bottom-[10%] right-[-5%] w-[30%] h-[30%] rounded-full bg-emerald-500/10 dark:bg-emerald-600/5 blur-[120px]" />
       </div>
 
-      {/* Changed space-y-8 to space-y-6 on mobile to compress content height */}
+ 
       <div className="max-w-4xl w-full text-center space-y-6 md:space-y-8">
    
         <motion.div 

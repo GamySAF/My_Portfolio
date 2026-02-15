@@ -7,7 +7,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <body className="antialiased">
         <ThemeProvider>
-          {/* THE NAVBAR MUST BE HERE */}
+         
           <UltraNavbar /> 
           {children}
         </ThemeProvider>

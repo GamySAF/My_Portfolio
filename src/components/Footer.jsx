@@ -79,7 +79,7 @@ const RefinedUltraFooter = () => {
           </div>
         </div>
 
-        {/* Bottom Metadata */}
+       
    
       </div>
     </footer>

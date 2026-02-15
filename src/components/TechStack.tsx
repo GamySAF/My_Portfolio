@@ -19,7 +19,7 @@ export default function TechStack() {
   const duplicatedTech = [...technologies, ...technologies, ...technologies];
 
   return (
-    /* Changed py-16 md:py-24 to pt-16 md:pt-24 pb-0 to remove bottom space */
+ 
     <section className="pt-16 md:pt-24 pb-0 bg-zinc-50 dark:bg-zinc-950 overflow-hidden perspective-1000">
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
@@ -38,7 +38,7 @@ export default function TechStack() {
         </div>
       </motion.div>
 
-      {/* Marquee Container */}
+      {/*  Container */}
       <div className="relative flex w-full group py-4 md:py-8">
         {/* Portal Shadows (More subtle on mobile) */}
         <div className="absolute inset-y-0 left-0 w-[10%] md:w-[15%] bg-gradient-to-r from-zinc-50 dark:from-zinc-950 to-transparent z-20 pointer-events-none" />

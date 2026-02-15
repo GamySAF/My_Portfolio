@@ -59,8 +59,8 @@ export default function Projects() {
     project.size === "lg" ? "md:col-span-2" : "md:col-span-1"
   } group relative rounded-[2.5rem] bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 overflow-hidden h-[500px] flex flex-col`}
 >
- {/* Dedicated Image Area */}
-{/* Dedicated Image Area */}
+
+{/*  Image Area */}
 <div className="relative h-[280px] md:h-[320px] w-full overflow-hidden border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#0a0a0b] flex items-center justify-center p-4 transition-colors duration-500">
   
   {/* Light Mode Image */}
