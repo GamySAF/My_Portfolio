@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Twitter, Mail, ArrowUpRight } from 'lucide-react';
+import { Github,Telegram, Mail, ArrowUpRight } from 'lucide-react';
 
 const RefinedUltraFooter = () => {
   return (
@@ -33,7 +33,7 @@ const RefinedUltraFooter = () => {
 
             {/* Middle: Navigation - Bold and Legible */}
             <nav className="flex items-center gap-8">
-              {['Works', 'About', 'Stack', 'Lab'].map((item) => (
+              {['Home', 'About', 'Projects', 'Contact'].map((item) => (
                 <a 
                   key={item}
                   href={`#${item.toLowerCase()}`}

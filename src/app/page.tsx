@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <main>
 
-      <section id="Hero"> <Hero /></section>
+      <section id="home"> <Hero /></section>
      
        <section id="techStack"><TechStack /></section>
      
